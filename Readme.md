@@ -37,7 +37,6 @@ My areas of Interests:
 
 ## 🤝 Connect with Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/likitha-s-818975238/ 
 - 📧 Email: likithas806@gmail.com  
 - 💻 GitHub: https://github.com/Likitha824
 
